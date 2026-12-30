@@ -1,15 +1,15 @@
 cask "dxde" do
   arch arm: "arm64", intel: "x86_64"
-  version "1.40.14"
-  sha256 arm: "021fba3069bb080d3674a41c1fc32e84fd01be614ceca51f169e720f65f9a65e",
-         intel: "d75fe305875a82ac3fe5d15517a0adccca9bae1b287da92421cb0adb3e06f85f"      
+  version "1.50.0"
+  sha256 arm: "5cf0d488ca93a06a8a9a33a0abe4858a7d08b1f512862d87880bc369319c1c88",
+         intel: "76b2f5ea0e13a64037f32a4089adf7bc46768cf17248be5a4d277ad5568028cb"
 
   url "https://files.dxsolutions.org/dxde-#{version}-#{arch}.dmg"
   name "dxde"
   desc "Program pro vedeni danove evidence (for czech tax records)"
   homepage "https://dxde.dxsolutions.org/"
 
-  depends_on macos: :sonoma
+  depends_on macos: :sequoia
 
   app "dxde.app"
 end

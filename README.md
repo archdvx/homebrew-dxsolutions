@@ -20,6 +20,11 @@
       width="135"
     />
     <img
+      alt="dxfaktura"
+      src="https://dxsolutions.org/images/dxfaktura.png"
+      width="135"
+    />
+    <img
       alt="wxdfast"
       src="https://dxsolutions.org/images/wxdfast.png"
       width="135"
@@ -38,6 +43,7 @@ Add this tap by executing `brew tap archdvx/dxsolutions` and then install the de
 * [dxtime](https://dxtime.dxsolutions.org/): `brew install --cask dxtime`
 * [dxreminders](https://dxreminders.dxsolutions.org/): `brew install --cask dxreminders`
 * [dxde](https://dxde.dxsolutions.org/): `brew install --cask dxde`
+* [dxfaktura](https://dxfaktura.dxsolutions.org/): `brew install --cask dxfaktura`
 * [wxDownload Fast](https://wxdfast.dxsolutions.org/): `brew install --cask wxdfast`
 
 ## Brew Documentation

@@ -1,8 +1,8 @@
 cask "dxde" do
   arch arm: "arm64", intel: "x86_64"
-  version "1.50.0"
-  sha256 arm: "5cf0d488ca93a06a8a9a33a0abe4858a7d08b1f512862d87880bc369319c1c88",
-         intel: "76b2f5ea0e13a64037f32a4089adf7bc46768cf17248be5a4d277ad5568028cb"
+  version "1.50.1"
+  sha256 arm: "9f95ac64e79b5986f60378c610a9149cfc19c96dc9ad069c1d54c530a2aeaddd",
+         intel: "7234c70ba55006d6e3717fdfdbe339e68b090eb9dd2384163e72d8d7ae469233"
 
   url "https://files.dxsolutions.org/dxde-#{version}-#{arch}.dmg"
   name "dxde"
